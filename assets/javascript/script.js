@@ -319,7 +319,7 @@ function imageStackAnimation() {
 
 document.fonts.ready.then(() => {
   locoScroll();
-  // loaderAnimation();
+  loaderAnimation();
   initMenuAnimation();
   cursorEffect();
   page2Animation();
